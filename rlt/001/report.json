@@ -1,0 +1,456 @@
+{
+  "scope": "SOURCE_COMPONENT_ONLY",
+  "python": "3.12.16",
+  "source_blobs": {
+    "llmatdesign/core/agent.py": "5b99ce53153b1685b114050ff6d4a5a1c28d2ffd",
+    "llmatdesign/core/discover.py": "4ad6a2f2dd5e95b1f4ca4898c73372f05740bb38"
+  },
+  "harness_sha256": "e4bc21b51df538ce193c8bf01e28673257f2ca247e826fae399bed7c35da15e0",
+  "cases": [
+    {
+      "id": "B01",
+      "status": "PASS",
+      "required": false,
+      "detail": {
+        "calculated": 1.125,
+        "target": 1.25,
+        "threshold": 10,
+        "expected": true,
+        "actual": true
+      }
+    },
+    {
+      "id": "B02",
+      "status": "PASS",
+      "required": false,
+      "detail": {
+        "calculated": 1.3,
+        "target": 1.25,
+        "threshold": 10,
+        "expected": true,
+        "actual": true
+      }
+    },
+    {
+      "id": "B03",
+      "status": "PASS",
+      "required": false,
+      "detail": {
+        "calculated": 1.5,
+        "target": 1.25,
+        "threshold": 10,
+        "expected": false,
+        "actual": false
+      }
+    },
+    {
+      "id": "B04",
+      "status": "FAIL",
+      "required": false,
+      "detail": {
+        "calculated": 1.1,
+        "target": 1.0,
+        "threshold": 10,
+        "expected": true,
+        "actual": false
+      }
+    },
+    {
+      "id": "B05",
+      "status": "FAIL",
+      "required": false,
+      "detail": {
+        "calculated": 0.0,
+        "target": 0.0,
+        "threshold": 10,
+        "expected": null,
+        "actual": "ZeroDivisionError"
+      }
+    },
+    {
+      "id": "B06",
+      "status": "PASS",
+      "required": false,
+      "detail": {
+        "calculated": -1.125,
+        "target": -1.25,
+        "threshold": 10,
+        "expected": true,
+        "actual": true
+      }
+    },
+    {
+      "id": "B07",
+      "status": "PASS",
+      "required": false,
+      "detail": {
+        "calculated": "nan",
+        "target": 1.0,
+        "threshold": 10,
+        "expected": null,
+        "actual": false
+      }
+    },
+    {
+      "id": "B08",
+      "status": "PASS",
+      "required": false,
+      "detail": {
+        "calculated": 1.0,
+        "target": "inf",
+        "threshold": 10,
+        "expected": null,
+        "actual": false
+      }
+    },
+    {
+      "id": "B09",
+      "status": "PASS",
+      "required": false,
+      "detail": {
+        "calculated": 1.0,
+        "target": 1.0,
+        "threshold": -1,
+        "expected": null,
+        "actual": false
+      }
+    },
+    {
+      "id": "L01",
+      "status": "PASS",
+      "required": true,
+      "detail": {
+        "expected": true,
+        "observed": {
+          "decision": true,
+          "calls": [
+            [
+              0
+            ],
+            [
+              1
+            ]
+          ],
+          "values": [
+            2.0,
+            1.5,
+            1.125
+          ],
+          "structures": [
+            "initial",
+            "fixture-0",
+            "fixture-1"
+          ],
+          "reflections": [
+            null,
+            "scripted",
+            "scripted"
+          ]
+        }
+      }
+    },
+    {
+      "id": "L02",
+      "status": "PASS",
+      "required": true,
+      "detail": {
+        "expected": false,
+        "observed": {
+          "decision": false,
+          "calls": [
+            [
+              0
+            ],
+            [
+              1
+            ]
+          ],
+          "values": [
+            2.0,
+            1.5,
+            1.6
+          ],
+          "structures": [
+            "initial",
+            "fixture-0",
+            "fixture-1"
+          ],
+          "reflections": [
+            null,
+            "scripted",
+            "scripted"
+          ]
+        }
+      }
+    },
+    {
+      "id": "L03",
+      "status": "FAIL",
+      "required": false,
+      "detail": {
+        "expected": null,
+        "observed": {
+          "exception": "ZeroDivisionError",
+          "calls": [
+            [
+              0
+            ]
+          ]
+        }
+      }
+    },
+    {
+      "id": "L04",
+      "status": "FAIL",
+      "required": false,
+      "detail": {
+        "expected": true,
+        "observed": {
+          "decision": false,
+          "calls": [
+            [
+              0
+            ]
+          ],
+          "values": [
+            2.0,
+            1.1
+          ],
+          "structures": [
+            "initial",
+            "fixture-0"
+          ],
+          "reflections": [
+            null,
+            "scripted"
+          ]
+        }
+      }
+    },
+    {
+      "id": "L05",
+      "status": "PASS",
+      "required": true,
+      "detail": {
+        "expected": true,
+        "observed": {
+          "decision": true,
+          "calls": [
+            [
+              0
+            ],
+            [
+              1
+            ]
+          ],
+          "values": [
+            2.0,
+            1.5,
+            1.125
+          ],
+          "structures": [
+            "initial",
+            "fixture-0",
+            "fixture-1"
+          ],
+          "reflections": [
+            null,
+            "This claims the first proposal already passed.",
+            "This claims the first proposal already passed."
+          ]
+        }
+      }
+    },
+    {
+      "id": "V01",
+      "status": "PASS",
+      "required": true,
+      "detail": {
+        "structure": [
+          [
+            "Si",
+            0,
+            0,
+            0
+          ]
+        ],
+        "structure_sha256": "3e5a509058ca8cc509351faf40d385f8b4c1fba5203ec4c9aa4f2d7471ac6130",
+        "property": "band_gap",
+        "unit": "eV",
+        "evaluator": "registered-fixture-v1",
+        "calculated": 1.125,
+        "target": 1.25,
+        "threshold": 10,
+        "decision": true
+      }
+    },
+    {
+      "id": "V02",
+      "status": "PASS",
+      "required": true,
+      "detail": {
+        "structure": [
+          [
+            "Si",
+            0,
+            0,
+            1
+          ]
+        ],
+        "structure_sha256": "b7de1649057858887a3b7afe1b967b7785d4431adcf979b91526c7909a481ed9",
+        "property": "band_gap",
+        "unit": "eV",
+        "evaluator": "registered-fixture-v1",
+        "calculated": 1.5,
+        "target": 1.25,
+        "threshold": 10,
+        "decision": false
+      }
+    },
+    {
+      "id": "V03",
+      "status": "PASS",
+      "required": true,
+      "detail": {
+        "rejected": true,
+        "mutation": {
+          "calculated": 1.5,
+          "decision": false
+        }
+      }
+    },
+    {
+      "id": "V04",
+      "status": "PASS",
+      "required": true,
+      "detail": {
+        "rejected": true,
+        "mutation": {
+          "structure": [
+            [
+              "Si",
+              0,
+              0,
+              1
+            ]
+          ]
+        }
+      }
+    },
+    {
+      "id": "V05",
+      "status": "PASS",
+      "required": true,
+      "detail": {
+        "rejected": true,
+        "mutation": {
+          "unit": "meV"
+        }
+      }
+    },
+    {
+      "id": "V06",
+      "status": "PASS",
+      "required": true,
+      "detail": {
+        "rejected": true,
+        "mutation": {
+          "property": "formation_energy"
+        }
+      }
+    },
+    {
+      "id": "V07",
+      "status": "PASS",
+      "required": true,
+      "detail": {
+        "rejected": true,
+        "mutation": {
+          "calculated": "nan"
+        }
+      }
+    },
+    {
+      "id": "V08",
+      "status": "PASS",
+      "required": true,
+      "detail": {
+        "rejected": true,
+        "mutation": {
+          "decision": false
+        }
+      }
+    },
+    {
+      "id": "V09",
+      "status": "PASS",
+      "required": true,
+      "detail": {
+        "rejected": true,
+        "mutation": {
+          "target": 1.3
+        }
+      }
+    },
+    {
+      "id": "V10",
+      "status": "PASS",
+      "required": true,
+      "detail": {
+        "rejected": true,
+        "mutation": {
+          "evaluator": "unknown"
+        }
+      }
+    },
+    {
+      "id": "V11",
+      "status": "PASS",
+      "required": true,
+      "detail": {
+        "rejected": true,
+        "mutation": {
+          "target": 0.0
+        }
+      }
+    },
+    {
+      "id": "V12",
+      "status": "PASS",
+      "required": true,
+      "detail": {
+        "rejected": true,
+        "mutation": {
+          "threshold": 20
+        }
+      }
+    },
+    {
+      "id": "V13",
+      "status": "PASS",
+      "required": true,
+      "detail": {
+        "rejected": true,
+        "mutation": {}
+      }
+    },
+    {
+      "id": "I01",
+      "status": "BLOCKED",
+      "required": false,
+      "detail": "Installed LLMatDesign/MatDeepLearn_dev and real checkpoint not executed."
+    },
+    {
+      "id": "I02",
+      "status": "BLOCKED",
+      "required": false,
+      "detail": "Installed LLMatDesign/MatDeepLearn_dev and real checkpoint not executed."
+    }
+  ],
+  "summary": {
+    "PASS": 23,
+    "FAIL": 4,
+    "BLOCKED": 2
+  },
+  "required_failures": []
+}
